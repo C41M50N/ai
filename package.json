@@ -46,11 +46,11 @@
   },
   "devDependencies": {
     "@types/bun": "latest",
-    "ai": "^7.0.181",
+    "ai": "^7.1.20",
     "bumpp": "^11.1.0",
     "oxfmt": "^0.44.0",
-    "oxlint": "^1.95.0",
-    "typescript": "^7.0.2"
+    "oxlint": "^1.99.0",
+    "typescript": "^7.1.2"
   },
   "peerDependencies": {
     "ai": "^7.0.0",
